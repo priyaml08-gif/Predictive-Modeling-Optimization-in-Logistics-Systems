@@ -1,0 +1,129 @@
+{
+    "dataset_shape": [
+        5000,
+        12
+    ],
+    "metrics": {
+        "Ridge Regression": {
+            "RMSE": 34.28473600312382,
+            "MAE": 23.889699277359192,
+            "MAPE": 20.593631372737097,
+            "R2": 0.8821822453250205
+        },
+        "Decision Tree": {
+            "RMSE": 33.73862934506013,
+            "MAE": 24.97521066978634,
+            "MAPE": 15.836035581396434,
+            "R2": 0.8859056883095962
+        },
+        "Random Forest": {
+            "RMSE": 22.510201083393415,
+            "MAE": 16.483669947948844,
+            "MAPE": 10.434718385839428,
+            "R2": 0.9492112093731128
+        },
+        "Gradient Boosting": {
+            "RMSE": 11.089041945397678,
+            "MAE": 7.967755133165696,
+            "MAPE": 5.375746146976226,
+            "R2": 0.9876747091929498
+        },
+        "Gradient Boosting (Tuned)": {
+            "RMSE": 10.410350612279457,
+            "MAE": 7.599813238185766,
+            "MAPE": 5.418238294366178,
+            "R2": 0.9891372487302511
+        }
+    },
+    "cv_summary": {
+        "Ridge Regression": {
+            "CV_RMSE_Mean": 33.74823994237762,
+            "CV_RMSE_Std": 1.8787583944297521,
+            "CV_MAE_Mean": 23.599516933406825,
+            "CV_MAE_Std": 0.7979076330552969,
+            "CV_R2_Mean": 0.8892493173814333,
+            "CV_R2_Std": 0.008356596366732753
+        },
+        "Decision Tree": {
+            "CV_RMSE_Mean": 35.4672745520217,
+            "CV_RMSE_Std": 1.3578882864852582,
+            "CV_MAE_Mean": 25.76798450992731,
+            "CV_MAE_Std": 0.7452467575313357,
+            "CV_R2_Mean": 0.8774569452862261,
+            "CV_R2_Std": 0.009699215757871782
+        },
+        "Random Forest": {
+            "CV_RMSE_Mean": 22.732599493456604,
+            "CV_RMSE_Std": 1.255369036594505,
+            "CV_MAE_Mean": 16.231863538266335,
+            "CV_MAE_Std": 0.4927824380668591,
+            "CV_R2_Mean": 0.9496454043197458,
+            "CV_R2_Std": 0.0051440412652187795
+        },
+        "Gradient Boosting": {
+            "CV_RMSE_Mean": 12.624237521926371,
+            "CV_RMSE_Std": 0.7996616076984637,
+            "CV_MAE_Mean": 8.913548977009066,
+            "CV_MAE_Std": 0.29458140642526554,
+            "CV_R2_Mean": 0.9844711352523003,
+            "CV_R2_Std": 0.0016963785230757471
+        }
+    },
+    "best_params": {
+        "regressor__learning_rate": 0.1,
+        "regressor__max_depth": 4,
+        "regressor__n_estimators": 200,
+        "regressor__subsample": 0.8
+    },
+    "top_features": [
+        {
+            "Feature": "distance_km",
+            "Importance": 0.5460237421449319
+        },
+        {
+            "Feature": "traffic_congestion_index",
+            "Importance": 0.19218970798704457
+        },
+        {
+            "Feature": "weather_severity_index",
+            "Importance": 0.10748527786704117
+        },
+        {
+            "Feature": "vehicle_type_Van",
+            "Importance": 0.0844372004619486
+        },
+        {
+            "Feature": "num_delivery_stops",
+            "Importance": 0.030661022055409076
+        },
+        {
+            "Feature": "vehicle_type_Heavy_Duty_Truck",
+            "Importance": 0.016882628050571887
+        },
+        {
+            "Feature": "time_window_slot_Morning_OffPeak",
+            "Importance": 0.01104175137716095
+        },
+        {
+            "Feature": "package_weight_kg",
+            "Importance": 0.006077918830928786
+        },
+        {
+            "Feature": "order_priority_Standard",
+            "Importance": 0.0019220148679210956
+        },
+        {
+            "Feature": "time_window_slot_Evening_Peak",
+            "Importance": 0.0018021394812445916
+        }
+    ],
+    "opt_summary": {
+        "baseline_cost": 24508.65,
+        "opt_cost": 6244.110528480666,
+        "cost_savings_pct": 74.52282957861544,
+        "baseline_late_count": 98,
+        "opt_late_count": 30,
+        "late_reduction_pct": 69.38775510204081,
+        "sample_size": 100
+    }
+}
